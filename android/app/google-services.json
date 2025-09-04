@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213024567819",
+    "project_id": "travel-place-e7033",
+    "storage_bucket": "travel-place-e7033.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213024567819:android:798ec1d744fc8a08560d0e",
+        "android_client_info": {
+          "package_name": "com.example.travel_place_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPEbHKAPGB91GimIg3ORTv_OO6E6EEQf4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
